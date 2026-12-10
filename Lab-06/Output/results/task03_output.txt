@@ -1,0 +1,21 @@
+﻿Failure screenshot saved -> task03_failure_test_wikipedia_wrong_title_fails_20261204_123142.png
+python.exe : .F
+At line:4 char:1
++ & $py -u "d:\Uni\Lab-06\Tasks\Task-03\task03_failure_screenshot.py" 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.F:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+======================================================================
+FAIL: test_wikipedia_wrong_title_fails (__main__.ScreenshotTest.test_wikipedia_wrong_title_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Uni\Lab-06\Tasks\Task-03\task03_failure_screenshot.py", line 39, in test_wikipedia_wrong_title_fails
+    assert "Not Wikipedia" in self.driver.title
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 2 tests in 11.431s
+
+FAILED (failures=1)

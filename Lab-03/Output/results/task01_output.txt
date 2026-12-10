@@ -1,0 +1,5 @@
+﻿First Name: Muhammad
+Last Name: Taha
+Email: tahazaidi085@example.com
+Gender (Male) selected: True
+Mobile Number: 0336243219
